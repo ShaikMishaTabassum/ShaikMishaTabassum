@@ -4,7 +4,7 @@ Final-year **Computer Science & Information Technology** student (B.E., CGPA 8.7
 
 - **Academic Background:** MVSR Engineering College (Osmania University) — Operating Systems, Computer Networks, DBMS, Software Engineering
 - **Target Path:** M.Sc. in Cloud / Distributed Systems & Software Architecture (Germany, Winter 2027)
-- **Contact:** [LinkedIn](https://linkedin.com/in/shaik-misha-tabassum-988140275) · [Email](mailto:shaikmisha2005@gmail.com)
+- **Contact:** [LinkedIn](https://linkedin.com/in/shaik-misha-tabassum-988140275) · [shaikmisha2005@gmail.com](mailto:shaikmisha2005@gmail.com)
 
 ---
 
