@@ -4,7 +4,7 @@ Computer Science & Information Technology student (B.E., 2027) focused on **Clou
 
 - **Location:** Hyderabad, India (Relocating to Germany for M.Sc., Winter 2027)
 - **Focus Areas:** Container Orchestration, Infrastructure as Code (IaC), CI/CD Security, Backend APIs
-- **Contact:** [LinkedIn](https://linkedin.com/in/shaik-misha-tabassum-988140275) · [Email](mailto:shaikmisha2005@gmail.com)
+- **Contact:** [LinkedIn](https://linkedin.com/in/shaik-misha-tabassum-988140275) · [shaikmisha2005@gmail.com](mailto:shaikmisha2005@gmail.com)
 
 ---
 
